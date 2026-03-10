@@ -1,0 +1,10 @@
+| Column Name      | Data Type | Description                            |
+| ---------------- | --------- | -------------------------------------- |
+| Transaction_ID   | Integer   | Unique identifier for each transaction |
+| Customer_ID      | String    | Unique customer identifier             |
+| Transaction_Date | Date      | Date of transaction                    |
+| Amount           | Float     | Transaction value                      |
+| Payment_Type     | String    | Payment method used                    |
+| Region           | String    | Geographic region                      |
+| Order_Status     | String    | Order completion status                |
+
